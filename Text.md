@@ -1,5 +1,3 @@
-## Text
-
 All textual elements can be reached via `Incident.Text`.
 
 ```c#
