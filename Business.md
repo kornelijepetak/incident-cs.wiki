@@ -1,5 +1,3 @@
-## Business
-
 Do you dare to name YOUR company by randomizing with `Incident.Business`?
 
 ```c#
