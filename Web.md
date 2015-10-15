@@ -1,5 +1,3 @@
-## Web
-
 Oh, the Web! 
 
 If anything's random, it's `Incident.Web`.
