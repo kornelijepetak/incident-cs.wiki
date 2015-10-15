@@ -1,5 +1,3 @@
-## Geo
-
 Some say the Earth is round, some say it's a disc.
 
 In any case, it's full of pretty, random stuff.
