@@ -1,5 +1,3 @@
-## Games
-
 Did you know a singular of *dice* is *a die*?
 
 The `Incident.Games` is full of them.
