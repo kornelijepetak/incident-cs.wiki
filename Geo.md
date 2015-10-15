@@ -6,7 +6,6 @@ In any case, it's full of pretty, random stuff.
 
 Check them out with `Incident.Geo`.
 
-##### `Incident.Geo`
 ```c#
 string .FullAddress 
 string .Address 
