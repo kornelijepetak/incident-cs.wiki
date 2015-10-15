@@ -1,5 +1,3 @@
-## Time
-
 "Time, Dr. Freeman? 
 
 Is it really that time again? 
