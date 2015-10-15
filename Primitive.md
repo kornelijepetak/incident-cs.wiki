@@ -1,6 +1,6 @@
-Primitives are basic data blocks of your .NET program, such as integers, doubles, datetimes, etc.
+Don't be primitive, randomize them.
 
-All primitives are available via `Incident.Primitive`.
+With `Incident.Primitive`, of course.
 
 ```c#
 bool .Boolean
