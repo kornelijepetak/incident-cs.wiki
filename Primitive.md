@@ -1,5 +1,3 @@
-## Primitives
-
 Primitives are basic data blocks of your .NET program, such as integers, doubles, datetimes, etc.
 
 All primitives are available via `Incident.Primitive`.
