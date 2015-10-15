@@ -1,4 +1,4 @@
-All textual elements can be reached via `Incident.Text`.
+Use `Incident.Text` for all your literary needs.
 
 ```c#
 char .ConsonantCharacter
