@@ -1,6 +1,6 @@
 ## Geo
 
-Some say Earth is round, some say it's a disc.
+Some say the Earth is round, some say it's a disc.
 
 In any case, it's full of pretty, random stuff.
 
@@ -36,3 +36,5 @@ string .CustomCoordinates(int precision)
 
 string .GeoHash 
 ```
+
+It's round, of course.
